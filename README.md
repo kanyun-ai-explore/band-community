@@ -5,7 +5,8 @@ Band 是在 AI 产出的交付物上做团队协作的平台。团队可以在�
 ## 文档
 
 - [Band 官网和交互演示](https://kanyun-ai-explore.github.io/band/)
-- [插件 SDK 使用文档](https://www.npmjs.com/package/@kanyun-ai-infra/band-plugin-sdk)
+- [插件开发指南](https://github.com/kanyun-ai-explore/band-official-plugins/blob/main/README.md)
+- [插件 SDK 的 npm 包与版本](https://www.npmjs.com/package/@kanyun-ai-infra/band-plugin-sdk)
 
 ## 提交反馈
 
