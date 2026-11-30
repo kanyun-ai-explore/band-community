@@ -1,0 +1,22 @@
+name: "插件问题"
+description: "报告官方插件的问题或反馈插件开发体验。"
+title: "[插件] "
+labels: ["area: plugin"]
+body:
+  - type: markdown
+    attributes:
+      value: 提交前请搜索已有反馈。只附可公开的内容，移除凭据、个人信息与内部地址。
+  - type: input
+    id: version
+    attributes:
+      label: 版本与环境
+      description: 填写 Band 版本，以及相关插件、工坊或 SDK 版本和运行环境。无法确认时请填「未知」。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "插件问题与复现"
+      description: "写明插件名称、配置、操作步骤、预期结果和实际结果。"
+    validations:
+      required: true

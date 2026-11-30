@@ -1,0 +1,22 @@
+name: "缺陷报告"
+description: "报告 Band 的功能异常或回归。"
+title: "[缺陷] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 提交前请搜索已有反馈。只附可公开的内容，移除凭据、个人信息与内部地址。
+  - type: input
+    id: version
+    attributes:
+      label: 版本与环境
+      description: 填写 Band 版本，以及相关插件、工坊或 SDK 版本和运行环境。无法确认时请填「未知」。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "复现步骤"
+      description: "列出操作步骤、预期结果和实际结果。"
+    validations:
+      required: true

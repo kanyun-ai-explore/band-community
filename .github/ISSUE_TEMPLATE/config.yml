@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密报告安全漏洞
+    url: https://github.com/kanyun-ai-explore/band-community/security/advisories/new
+    about: 漏洞、越权或可能导致数据泄露的问题请通过 GitHub 私密提交。

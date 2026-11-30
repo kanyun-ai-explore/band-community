@@ -1,0 +1,22 @@
+name: "功能建议"
+description: "建议新增功能或改进现有体验。"
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: 提交前请搜索已有反馈。只附可公开的内容，移除凭据、个人信息与内部地址。
+  - type: input
+    id: version
+    attributes:
+      label: 版本与环境
+      description: 填写 Band 版本，以及相关插件、工坊或 SDK 版本和运行环境。无法确认时请填「未知」。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "场景与现有操作"
+      description: "描述使用场景、当前操作或复现步骤，以及希望达成的结果。"
+    validations:
+      required: true
