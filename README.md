@@ -32,7 +32,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/shot-project-dark.png">
-  <img alt="Band 项目页：左侧流程，中间三份候选主视觉，右侧成员的意见、Rondo 的回复与正在跑的回合" src=".github/assets/shot-project-light.png" width="100%">
+  <img alt="Band 项目页：左侧导航与流程，中间三份候选主视觉，右侧成员的意见、Rondo 的回复与正在跑的回合" src=".github/assets/shot-project-light.png" width="100%">
 </picture>
 
 <sub>宣传视频工坊的一个项目：流程走到「主视觉」阶段，三版候选并排；成员在候选上提意见，Rondo 改出新一版，等提意见的人确认。</sub>
