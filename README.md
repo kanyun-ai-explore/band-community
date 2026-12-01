@@ -32,10 +32,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/shot-project-dark.png">
-  <img alt="Band 项目页：左侧流程，中间三份候选主视觉，右侧意见与 Agent 的回执" src=".github/assets/shot-project-light.png" width="100%">
+  <img alt="Band 项目页：左侧流程，中间三份候选主视觉，右侧成员的意见、Rondo 的回复与正在跑的回合" src=".github/assets/shot-project-light.png" width="100%">
 </picture>
 
-<sub>一个宣传视频项目：流程走到「主视觉」阶段，团队在三份候选上提意见、投票，Agent 按意见改出下一版，等提意见的人确认。</sub>
+<sub>宣传视频工坊的一个项目：流程走到「主视觉」阶段，三版候选并排；成员在候选上提意见，Rondo 改出新一版，等提意见的人确认。</sub>
 
 ## Band 是什么
 
