@@ -28,7 +28,7 @@
   <a href="SECURITY.md">安全报告</a>
 </p>
 
-> **English.** Band is a collaboration platform for work that AI produces: teams comment directly on a draft, hand the changes to an AI agent, and review, approve and ship the next version together. This repository is Band's public front door. Use it to report bugs, suggest features, ask about plugins and workshops, or report a vulnerability privately. Source code lives in the open-source repositories listed below. Most content is written in Chinese; issues in English are welcome.
+> **English.** Band is a collaboration platform for work that AI produces: teams comment directly on a draft, hand the changes to an AI agent, and review, approve and ship the next version together. This repository is Band's public front door. Use it to report bugs, suggest features, ask about plugins and workshops, or report a vulnerability privately. Source code lives in the open-source repositories listed below. Public `band-*` repositories do not accept external pull requests; please share feedback via Issues here. Most content is written in Chinese; issues in English are welcome.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/shot-project-dark.png">
@@ -74,9 +74,9 @@ AI 能很快做出一稿，难的是团队怎么一起把它改到能交付。Ba
 |---|---|---|
 | [Band 官方插件](https://github.com/kanyun-ai-explore/band-official-plugins) | 官方插件源码：查看器、面板、协作组件；写插件时最好的参照 | [![plugin-sdk](https://img.shields.io/npm/v/@kanyun-ai-infra/band-plugin-sdk?label=plugin-sdk)](https://www.npmjs.com/package/@kanyun-ai-infra/band-plugin-sdk) |
 | [Band 官方工坊](https://github.com/kanyun-ai-explore/band-official-workshops) | 可直接使用的工坊定义与示例：文档写作、宣传视频、网页、教具等 | [![band-cli](https://img.shields.io/npm/v/@kanyun-ai-infra/band-cli?label=band-cli)](https://www.npmjs.com/package/@kanyun-ai-infra/band-cli) |
-| [Band Design](https://github.com/kanyun-ai-explore/band-design) | 设计规范站点：基础、44 个组件、页面与写插件的规则 | [![band-design](https://img.shields.io/npm/v/band-design?label=band-design)](https://www.npmjs.com/package/band-design) |
+| [Band Design](https://github.com/kanyun-ai-explore/band-design) | 设计系统与规范站点：令牌、组件库、基础、60 个组件页、页面与写插件的规则 | [![band-design](https://img.shields.io/npm/v/band-design?label=band-design)](https://www.npmjs.com/package/band-design) |
 
-各仓库都按 [Apache-2.0](LICENSE) 许可。代码与文档的改动请按对应仓库的贡献指引提交。
+各仓库都按 [Apache-2.0](LICENSE) 许可。所有 `band-*` 开源仓库目前均暂不接收外部 Pull Request，问题、建议与文档反馈请统一在本仓 [Issues](https://github.com/kanyun-ai-explore/band-community/issues/new/choose) 提交。
 
 ## 提交反馈
 
